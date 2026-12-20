@@ -41,7 +41,7 @@
     }
 
     function formatMoney(amount) {
-        return "$" + amount.toFixed(2);
+        return "₹" + Math.round(amount).toLocaleString("en-IN");
     }
 
     function normalizeImage(src) {
@@ -321,7 +321,7 @@
             '<span class="fcp-icon"><i class="fa-solid fa-cart-arrow-down"></i><span class="fcp-badge">0</span></span>',
             '<span class="fcp-info">',
             '  <span class="fcp-count">0 Items Added</span>',
-            '  <span class="fcp-sub">Total: $0.00</span>',
+            '  <span class="fcp-sub">Total: ₹0</span>',
             '</span>',
             '<span class="fcp-cta">Checkout <i class="fa-solid fa-arrow-right"></i></span>'
         ].join("");

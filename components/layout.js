@@ -27,7 +27,7 @@
                     </li>
                     <li>
                         <i class="fa-solid fa-envelope"></i>
-                        <a href="mailto:info@example.com">info@example.com</a>
+                        <a href="mailto:hello@emberandolive.in">hello@emberandolive.in</a>
                     </li>
                 </ul>
             </div>
@@ -38,7 +38,7 @@
             <div class="mega-menu-wrapper">
                 <div class="header-main">
                     <a href="${base}index.html" class="logo">
-                        <img src="${base}assets/img/logo/white-logo.svg" alt="img">
+                        <img src="${base}assets/img/logo/logo.png" alt="Ember &amp; Olive">
                     </a>
                     <div class="mean__menu-wrapper">
                         <div class="main-menu">
@@ -131,7 +131,7 @@
         </div>
         <div class="copyright-text wow fadeInUp" data-wow-delay=".7s">
             <p>
-                Foodify 2026 | All Rights Reserved.
+                Ember & Olive 2026 | All Rights Reserved.
             </p>
             <ul>
                 <li>

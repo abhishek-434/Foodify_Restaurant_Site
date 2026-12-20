@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <!--<< Header Area >>-->
 
@@ -8,9 +8,9 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="author" content="gramentheme">
-    <meta name="description" content="Foodify – Fast Food & Restaurant HTML Template">
+    <meta name="description" content="Ember & Olive – Where Taste Meets Elegance">
     <!-- ======== Page title ============ -->
-    <title>Foodify – Fast Food & Restaurant HTML Template</title>
+    <title>Ember & Olive – Where Taste Meets Elegance</title>
     <!--<< Favcion >>-->
     <link rel="shortcut icon" href="../assets/img/favicon.svg">
     <!--<< Bootstrap min.css >>-->
@@ -57,7 +57,7 @@
                         <div class="offcanvas__top d-flex justify-content-between align-items-center">
                             <div class="offcanvas__logo">
                                 <a href="../index.html">
-                                        <img src="../assets/img/logo/white-logo.svg" alt="logo-img">
+                                        <img src="../assets/img/logo/logo.png" alt="logo-img">
                                     </a>
                             </div>
                             <div class="offcanvas__close">
@@ -75,13 +75,13 @@
                             <div class="contact-details">
                                 <span class="sub-info">Phone</span>
                                 <p>
-                                    <a href="tel:+01755520127">017 5552-0127</a>
+                                    <a href="tel:+919876543210">+91 98765 43210</a>
                                 </p>
                             </div>
                             <div class="contact-details">
                                 <span class="sub-info">Email</span>
                                 <p>
-                                    <a href="mailto:info@example.com">info@example.com</a>
+                                    <a href="mailto:hello@emberandolive.in">hello@emberandolive.in</a>
                                 </p>
                             </div>
                             <div class="contact-details">
@@ -156,6 +156,42 @@
                 <!-- Shop Section Start -->
                 <section class="shop-section-inner section-padding">
                     <style>
+                        .shop-filter-bar {
+                            display: flex;
+                            justify-content: center;
+                            flex-wrap: wrap;
+                            gap: 10px;
+                            margin-bottom: 40px;
+                        }
+                        .shop-filter-btn {
+                            padding: 10px 22px;
+                            border-radius: 999px;
+                            border: 1.5px solid #e2d9cb;
+                            background: #ffffff;
+                            color: #141414;
+                            font-size: 14px;
+                            font-weight: 600;
+                            cursor: pointer;
+                            transition: all 0.2s ease;
+                        }
+                        .shop-filter-btn:hover,
+                        .shop-filter-btn.is-active {
+                            background: var(--theme, #ff5e14);
+                            border-color: var(--theme, #ff5e14);
+                            color: #ffffff;
+                        }
+                        .cuisine-badge {
+                            display: inline-block;
+                            font-size: 12px;
+                            font-weight: 600;
+                            text-transform: uppercase;
+                            letter-spacing: 0.6px;
+                            color: #7a5c3e;
+                            background: #f5ede1;
+                            padding: 4px 12px;
+                            border-radius: 999px;
+                            margin-bottom: 8px;
+                        }
                         .shop-inner-itemss .food-content .doller {
                             display: block;
                             margin-top: 12px;
@@ -175,277 +211,291 @@
                         }
                     </style>
                     <div class="container">
-                        <div class="row g-4">
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".3s">
-                                <div class="shop-inner-itemss">
-                                    <div class="food-thumb">
-                                        <img src="../assets/img/food-01.png" alt="">
-                                    </div>
-                                    <div class="food-content">
-                                        <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">
-                                                    Grilled Chicken Caesar
-                                                </a>
-                                        </h2>
-                                        <p>..// Romaine ..//</p>
-                                        <span class="doller">$10.00</span>
-                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".5s">
-                                <div class="shop-inner-itemss">
-                                    <div class="food-thumb">
-                                        <img src="../assets/img/food-02.png" alt="">
-                                    </div>
-                                    <div class="food-content">
-                                        <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">
-                                                    Quinoa & Roasted Veggies
-                                                </a>
-                                        </h2>
-                                        <p>..// Vinaigrette ..//</p>
-                                        <span class="doller">$15.00</span>
-                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".7s">
-                                <div class="shop-inner-itemss">
-                                    <div class="food-thumb">
-                                        <img src="../assets/img/food-03.png" alt="">
-                                    </div>
-                                    <div class="food-content">
-                                        <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">
-                                                    Avocado Toast Deluxe
-                                                </a>
-                                        </h2>
-                                        <p>..// Poached egg ..//</p>
-                                        <span class="doller">$18.00</span>
-                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".3s">
-                                <div class="shop-inner-itemss">
-                                    <div class="food-thumb">
-                                        <img src="../assets/img/food-04.png" alt="">
-                                    </div>
-                                    <div class="food-content">
-                                        <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">
-                                                   Creamy Alfredo Pasta
-                                                </a>
-                                        </h2>
-                                        <p>..// Mozzarella ..//</p>
-                                        <span class="doller">$10.00</span>
-                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".5s">
-                                <div class="shop-inner-itemss">
-                                    <div class="food-thumb">
-                                        <img src="../assets/img/food-02.png" alt="">
-                                    </div>
-                                    <div class="food-content">
-                                        <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">
-                                                    Quinoa & Roasted Veggies
-                                                </a>
-                                        </h2>
-                                        <p>..// Vinaigrette ..//</p>
-                                        <span class="doller">$15.00</span>
-                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".7s">
-                                <div class="shop-inner-itemss">
-                                    <div class="food-thumb">
-                                        <img src="../assets/img/food-01.png" alt="">
-                                    </div>
-                                    <div class="food-content">
-                                        <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">
-                                                    Grilled Chicken Caesar
-                                                </a>
-                                        </h2>
-                                        <p>..// Romaine ..//</p>
-                                        <span class="doller">$10.00</span>
-                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Menu Items Added to Shop -->
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".3s">
-                                <div class="shop-inner-itemss">
-                                    <div class="food-thumb">
-                                        <img src="../assets/img/shop-prawns.jpg" class="dish-circle-img" alt="Spicy Garlic Prawns">
-                                    </div>
-                                    <div class="food-content">
-                                        <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">Spicy Garlic Prawns</a>
-                                        </h2>
-                                        <p>..// Garlic Kick ..//</p>
-                                        <span class="doller">$14.50</span>
-                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".5s">
-                                <div class="shop-inner-itemss">
-                                    <div class="food-thumb">
-                                        <img src="../assets/img/shop-seabass.jpg" class="dish-circle-img" alt="Lemon Butter Sea Bass">
-                                    </div>
-                                    <div class="food-content">
-                                        <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">Lemon Butter Sea Bass</a>
-                                        </h2>
-                                        <p>..// Citrus-Infused ..//</p>
-                                        <span class="doller">$17.00</span>
-                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".7s">
+                        <div class="shop-filter-bar" role="tablist" aria-label="Indian Cuisine Filter">
+                            <button type="button" class="shop-filter-btn is-active" data-filter="all">All Indian Dishes</button>
+                            <button type="button" class="shop-filter-btn" data-filter="north">North Indian</button>
+                            <button type="button" class="shop-filter-btn" data-filter="south">South Indian</button>
+                            <button type="button" class="shop-filter-btn" data-filter="east">East Indian</button>
+                            <button type="button" class="shop-filter-btn" data-filter="west">West Indian</button>
+                        </div>
+                        <div class="row g-4" id="shop-dishes-grid">
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="north" data-wow-delay=".3s">
                                 <div class="shop-inner-itemss">
                                     <div class="food-thumb">
                                         <img src="../assets/img/shop-butter-chicken.jpg" class="dish-circle-img" alt="Special Butter Chicken">
                                     </div>
                                     <div class="food-content">
+                                        <span class="cuisine-badge">North Indian</span>
                                         <h2 class="title-24">
                                             <a href="../shop/shop-details.html">Special Butter Chicken</a>
                                         </h2>
-                                        <p>..// Creamy Spice ..//</p>
-                                        <span class="doller">$13.50</span>
+                                        <p>..// Creamy & Bursting with Spice ..//</p>
+                                        <span class="doller">₹380</span>
                                         <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="north" data-wow-delay=".5s">
                                 <div class="shop-inner-itemss">
                                     <div class="food-thumb">
-                                        <img src="../assets/img/shop-lobster-pasta.jpg" class="dish-circle-img" alt="Lobster Alfredo Pasta">
+                                        <img src="../assets/img/indian-paneer-tikka.jpg" class="dish-circle-img" alt="Paneer Tikka Masala">
                                     </div>
                                     <div class="food-content">
+                                        <span class="cuisine-badge">North Indian</span>
                                         <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">Lobster Alfredo Pasta</a>
+                                            <a href="../shop/shop-details.html">Paneer Tikka Masala</a>
                                         </h2>
-                                        <p>..// Seafood Indulgence ..//</p>
-                                        <span class="doller">$16.99</span>
+                                        <p>..// Charred Paneer in Rich Gravy ..//</p>
+                                        <span class="doller">₹320</span>
                                         <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="north" data-wow-delay=".7s">
                                 <div class="shop-inner-itemss">
                                     <div class="food-thumb">
-                                        <img src="../assets/img/shop-shawarma.jpg" class="dish-circle-img" alt="Lamb Shawarma Wrap">
+                                        <img src="../assets/img/indian-dal-makhani.jpg" class="dish-circle-img" alt="Dal Makhani & Garlic Naan">
                                     </div>
                                     <div class="food-content">
+                                        <span class="cuisine-badge">North Indian</span>
                                         <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">Lamb Shawarma Wrap</a>
+                                            <a href="../shop/shop-details.html">Dal Makhani & Garlic Naan</a>
                                         </h2>
-                                        <p>..// Spiced Wrap ..//</p>
-                                        <span class="doller">$10.50</span>
+                                        <p>..// Slow-Simmered Black Lentils ..//</p>
+                                        <span class="doller">₹280</span>
                                         <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="north" data-wow-delay=".3s">
                                 <div class="shop-inner-itemss">
                                     <div class="food-thumb">
-                                        <img src="../assets/img/shop-buddha-bowl.jpg" class="dish-circle-img" alt="Vegan Buddha Bowl">
+                                        <img src="../assets/img/indian-rogan-josh.jpg" class="dish-circle-img" alt="Kashmiri Rogan Josh">
                                     </div>
                                     <div class="food-content">
+                                        <span class="cuisine-badge">North Indian</span>
                                         <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">Vegan Buddha Bowl</a>
+                                            <a href="../shop/shop-details.html">Kashmiri Rogan Josh</a>
                                         </h2>
-                                        <p>..// Plant-Powered ..//</p>
-                                        <span class="doller">$12.00</span>
+                                        <p>..// Aromatic Kashmiri Lamb Curry ..//</p>
+                                        <span class="doller">₹450</span>
                                         <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="south" data-wow-delay=".5s">
                                 <div class="shop-inner-itemss">
                                     <div class="food-thumb">
-                                        <img src="../assets/img/shop-fruit-tart.jpg" class="dish-circle-img" alt="Seasonal Fruit Tart">
+                                        <img src="../assets/img/indian-masala-dosa.jpg" class="dish-circle-img" alt="Masala Dosa & Sambar">
                                     </div>
                                     <div class="food-content">
+                                        <span class="cuisine-badge">South Indian</span>
                                         <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">Seasonal Fruit Tart</a>
+                                            <a href="../shop/shop-details.html">Masala Dosa & Sambar</a>
                                         </h2>
-                                        <p>..// Freshly Baked ..//</p>
-                                        <span class="doller">$9.99</span>
+                                        <p>..// Crispy Crepe & Spiced Potato ..//</p>
+                                        <span class="doller">₹180</span>
                                         <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="south" data-wow-delay=".7s">
                                 <div class="shop-inner-itemss">
                                     <div class="food-thumb">
-                                        <img src="../assets/img/shop-mint-lemonade.jpg" class="dish-circle-img" alt="Fresh Mint Lemonade">
+                                        <img src="../assets/img/indian-biryani.jpg" class="dish-circle-img" alt="Hyderabadi Chicken Biryani">
                                     </div>
                                     <div class="food-content">
+                                        <span class="cuisine-badge">South Indian</span>
                                         <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">Fresh Mint Lemonade</a>
+                                            <a href="../shop/shop-details.html">Hyderabadi Chicken Biryani</a>
                                         </h2>
-                                        <p>..// Refreshing Zing ..//</p>
-                                        <span class="doller">$14.99</span>
+                                        <p>..// Saffron Basmati & Dum Chicken ..//</p>
+                                        <span class="doller">₹360</span>
                                         <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".7s">
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="south" data-wow-delay=".3s">
                                 <div class="shop-inner-itemss">
                                     <div class="food-thumb">
-                                        <img src="../assets/img/shop-bolognese.jpg" class="dish-circle-img" alt="Spaghetti Bolognese">
+                                        <img src="../assets/img/indian-chettinad.jpg" class="dish-circle-img" alt="Chettinad Pepper Chicken">
                                     </div>
                                     <div class="food-content">
+                                        <span class="cuisine-badge">South Indian</span>
                                         <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">Spaghetti Bolognese</a>
+                                            <a href="../shop/shop-details.html">Chettinad Pepper Chicken</a>
                                         </h2>
-                                        <p>..// Italian Comfort ..//</p>
-                                        <span class="doller">$10.50</span>
+                                        <p>..// Cracked Pepper & Curry Leaves ..//</p>
+                                        <span class="doller">₹350</span>
                                         <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".3s">
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="south" data-wow-delay=".5s">
                                 <div class="shop-inner-itemss">
                                     <div class="food-thumb">
-                                        <img src="../assets/img/shop-salmon-sushi.jpg" class="dish-circle-img" alt="Salmon Sushi Platter">
+                                        <img src="../assets/img/indian-idli-vada.jpg" class="dish-circle-img" alt="Idli Vada Platter">
                                     </div>
                                     <div class="food-content">
+                                        <span class="cuisine-badge">South Indian</span>
                                         <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">Salmon Sushi Platter</a>
+                                            <a href="../shop/shop-details.html">Idli Vada Platter</a>
                                         </h2>
-                                        <p>..// Ocean-Inspired ..//</p>
-                                        <span class="doller">$11.00</span>
+                                        <p>..// Steamed Rice Cakes & Vada ..//</p>
+                                        <span class="doller">₹150</span>
                                         <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay=".5s">
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="east" data-wow-delay=".7s">
                                 <div class="shop-inner-itemss">
                                     <div class="food-thumb">
-                                        <img src="../assets/img/shop-veggie-wrap.jpg" class="dish-circle-img" alt="Grilled Veggie Wrap">
+                                        <img src="../assets/img/indian-macher-jhol.jpg" class="dish-circle-img" alt="Bengali Macher Jhol">
                                     </div>
                                     <div class="food-content">
+                                        <span class="cuisine-badge">East Indian</span>
                                         <h2 class="title-24">
-                                            <a href="../shop/shop-details.html">Grilled Veggie Wrap</a>
+                                            <a href="../shop/shop-details.html">Bengali Macher Jhol</a>
                                         </h2>
-                                        <p>..// Perfectly Grilled ..//</p>
-                                        <span class="doller">$8.50</span>
+                                        <p>..// Mustard & Turmeric Fish Curry ..//</p>
+                                        <span class="doller">₹420</span>
+                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="east" data-wow-delay=".3s">
+                                <div class="shop-inner-itemss">
+                                    <div class="food-thumb">
+                                        <img src="../assets/img/indian-kathi-roll.jpg" class="dish-circle-img" alt="Kolkata Kathi Roll">
+                                    </div>
+                                    <div class="food-content">
+                                        <span class="cuisine-badge">East Indian</span>
+                                        <h2 class="title-24">
+                                            <a href="../shop/shop-details.html">Kolkata Kathi Roll</a>
+                                        </h2>
+                                        <p>..// Flaky Paratha & Spiced Tikka ..//</p>
+                                        <span class="doller">₹220</span>
+                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="east" data-wow-delay=".5s">
+                                <div class="shop-inner-itemss">
+                                    <div class="food-thumb">
+                                        <img src="../assets/img/indian-litti-chokha.jpg" class="dish-circle-img" alt="Bihari Litti Chokha">
+                                    </div>
+                                    <div class="food-content">
+                                        <span class="cuisine-badge">East Indian</span>
+                                        <h2 class="title-24">
+                                            <a href="../shop/shop-details.html">Bihari Litti Chokha</a>
+                                        </h2>
+                                        <p>..// Charred Litti & Smoky Chokha ..//</p>
+                                        <span class="doller">₹190</span>
+                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="east" data-wow-delay=".7s">
+                                <div class="shop-inner-itemss">
+                                    <div class="food-thumb">
+                                        <img src="../assets/img/indian-rasgulla.jpg" class="dish-circle-img" alt="Rasgulla & Mishti Doi">
+                                    </div>
+                                    <div class="food-content">
+                                        <span class="cuisine-badge">East Indian</span>
+                                        <h2 class="title-24">
+                                            <a href="../shop/shop-details.html">Rasgulla & Mishti Doi</a>
+                                        </h2>
+                                        <p>..// Saffron Syrup & Sweet Yogurt ..//</p>
+                                        <span class="doller">₹140</span>
+                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="west" data-wow-delay=".3s">
+                                <div class="shop-inner-itemss">
+                                    <div class="food-thumb">
+                                        <img src="../assets/img/shop-prawns.jpg" class="dish-circle-img" alt="Goan Prawn Curry">
+                                    </div>
+                                    <div class="food-content">
+                                        <span class="cuisine-badge">West Indian</span>
+                                        <h2 class="title-24">
+                                            <a href="../shop/shop-details.html">Goan Prawn Curry</a>
+                                        </h2>
+                                        <p>..// Coconut & Tangy Tamarind ..//</p>
+                                        <span class="doller">₹480</span>
+                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="west" data-wow-delay=".5s">
+                                <div class="shop-inner-itemss">
+                                    <div class="food-thumb">
+                                        <img src="../assets/img/shop-seabass.jpg" class="dish-circle-img" alt="Goan Fish Curry">
+                                    </div>
+                                    <div class="food-content">
+                                        <span class="cuisine-badge">West Indian</span>
+                                        <h2 class="title-24">
+                                            <a href="../shop/shop-details.html">Goan Fish Curry</a>
+                                        </h2>
+                                        <p>..// Coastal Spiced Sea Bass ..//</p>
+                                        <span class="doller">₹440</span>
+                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="west" data-wow-delay=".7s">
+                                <div class="shop-inner-itemss">
+                                    <div class="food-thumb">
+                                        <img src="../assets/img/indian-dhokla.jpg" class="dish-circle-img" alt="Gujarati Khaman Dhokla">
+                                    </div>
+                                    <div class="food-content">
+                                        <span class="cuisine-badge">West Indian</span>
+                                        <h2 class="title-24">
+                                            <a href="../shop/shop-details.html">Gujarati Khaman Dhokla</a>
+                                        </h2>
+                                        <p>..// Fluffy Tempered Savory Squares ..//</p>
+                                        <span class="doller">₹160</span>
+                                        <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-lg-6 shop-dish-col wow fadeInUp" data-region="west" data-wow-delay=".3s">
+                                <div class="shop-inner-itemss">
+                                    <div class="food-thumb">
+                                        <img src="../assets/img/indian-dal-baati.jpg" class="dish-circle-img" alt="Rajasthani Dal Baati Churma">
+                                    </div>
+                                    <div class="food-content">
+                                        <span class="cuisine-badge">West Indian</span>
+                                        <h2 class="title-24">
+                                            <a href="../shop/shop-details.html">Rajasthani Dal Baati Churma</a>
+                                        </h2>
+                                        <p>..// Ghee-Soaked Baati & Dal ..//</p>
+                                        <span class="doller">₹340</span>
                                         <a href="../shop/shop-cart.html" class="cart-btn"><i class="fa-solid fa-cart-arrow-down"></i> Add to cart</a>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
+                    <script>
+                        (function () {
+                            var btns = document.querySelectorAll(".shop-filter-btn");
+                            var cols = document.querySelectorAll(".shop-dish-col");
+                            for (var i = 0; i < btns.length; i++) {
+                                btns[i].addEventListener("click", function () {
+                                    var filter = this.getAttribute("data-filter");
+                                    for (var j = 0; j < btns.length; j++) {
+                                        btns[j].classList.remove("is-active");
+                                    }
+                                    this.classList.add("is-active");
+                                    for (var k = 0; k < cols.length; k++) {
+                                        var r = cols[k].getAttribute("data-region");
+                                        cols[k].style.display = (filter === "all" || r === filter) ? "" : "none";
+                                    }
+                                });
+                            }
+                        })();
+                    </script>
                 </section>
 
                 <!-- Footer Section Start -->

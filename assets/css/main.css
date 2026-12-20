@@ -699,7 +699,7 @@ span {
 
 .loader {
     width: fit-content;
-    font-size: 120px;
+    font-size: 84px;
     line-height: 1.5;
     font-family: "ZCOOL XiaoWei", sans-serif;
     font-style: initial;
@@ -713,12 +713,12 @@ span {
 
 @media (max-width: 575px) {
     .loader {
-        font-size: 70px;
+        font-size: 38px;
     }
 }
 
 .loader:before {
-    content: "Foodify ";
+    content: "Ember & Olive ";
 }
 
 @keyframes l9 {
@@ -1253,9 +1253,25 @@ span {
     position: relative;
 }
 
+.header-main .logo img,
+.offcanvas__logo img {
+    max-height: 68px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 1199px) {
+    .header-main .logo img {
+        max-height: 54px;
+        width: auto;
+    }
+}
+
 @media (max-width: 575px) {
     .header-main .logo img {
-        width: 120px;
+        max-height: 46px;
+        width: auto;
     }
 }
 
