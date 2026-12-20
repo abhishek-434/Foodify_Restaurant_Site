@@ -87,7 +87,7 @@
                             <div class="contact-details">
                                 <span class="sub-info">Location</span>
                                 <p>
-                                    No 38 A, East Madison Street, Baltimore,
+                                    No 38 A, MG Road, Indiranagar, Bengaluru, Karnataka 560038
                                 </p>
                             </div>
                         </div>
@@ -154,130 +154,379 @@
                 </div>
 
                 <!-- Checkout Section Start -->
-                <section class="checkout-section fix section-padding">
+                <section class="checkout-section fix section-padding" style="background-color: #faf6f0;">
+                    <style>
+                        .fd-checkout-card {
+                            background: #ffffff;
+                            border: 1px solid #ece3d5;
+                            border-radius: 14px;
+                            padding: 28px;
+                            box-shadow: 0 8px 28px rgba(20, 20, 20, 0.05);
+                            margin-bottom: 24px;
+                        }
+                        .fd-step-header {
+                            display: flex;
+                            align-items: center;
+                            gap: 12px;
+                            margin-bottom: 22px;
+                            padding-bottom: 14px;
+                            border-bottom: 1px solid #f0e8dc;
+                        }
+                        .fd-step-num {
+                            width: 32px;
+                            height: 32px;
+                            border-radius: 50%;
+                            background: var(--theme, #ff5e14);
+                            color: #fff;
+                            font-weight: 700;
+                            font-size: 14px;
+                            display: inline-flex;
+                            align-items: center;
+                            justify-content: center;
+                            flex-shrink: 0;
+                        }
+                        .fd-step-header h2,
+                        .fd-step-header h3 {
+                            margin: 0;
+                            font-size: 22px;
+                            font-weight: 700;
+                            color: #141414;
+                        }
+                        .fd-field label {
+                            display: block;
+                            font-size: 13px;
+                            font-weight: 600;
+                            color: #444;
+                            margin-bottom: 6px;
+                        }
+                        .fd-field input,
+                        .fd-field textarea,
+                        .fd-field select {
+                            width: 100%;
+                            padding: 12px 14px;
+                            border: 1px solid #e2d9cb;
+                            border-radius: 8px;
+                            background: #fdfbf7;
+                            color: #141414;
+                            font-size: 14px;
+                            transition: border-color 0.2s, box-shadow 0.2s;
+                        }
+                        .fd-field input:focus,
+                        .fd-field textarea:focus,
+                        .fd-field select:focus {
+                            outline: none;
+                            border-color: var(--theme, #ff5e14);
+                            box-shadow: 0 0 0 3px rgba(255, 94, 20, 0.12);
+                            background: #fff;
+                        }
+                        .fd-field textarea {
+                            min-height: 90px;
+                            resize: vertical;
+                        }
+                        .fd-pay-options {
+                            display: grid;
+                            grid-template-columns: repeat(3, 1fr);
+                            gap: 12px;
+                            margin-bottom: 18px;
+                        }
+                        @media (max-width: 767px) {
+                            .fd-pay-options {
+                                grid-template-columns: 1fr;
+                            }
+                        }
+                        .fd-pay-option {
+                            position: relative;
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+                            padding: 14px 16px;
+                            border: 1.5px solid #e2d9cb;
+                            border-radius: 10px;
+                            background: #fdfbf7;
+                            cursor: pointer;
+                            transition: all 0.2s ease;
+                            margin: 0;
+                        }
+                        .fd-pay-option:hover {
+                            border-color: var(--theme, #ff5e14);
+                        }
+                        .fd-pay-option:has(input:checked) {
+                            border-color: var(--theme, #ff5e14);
+                            background: #fff5ef;
+                            box-shadow: 0 4px 14px rgba(255, 94, 20, 0.12);
+                        }
+                        .fd-pay-option input[type="radio"] {
+                            width: 17px;
+                            height: 17px;
+                            accent-color: var(--theme, #ff5e14);
+                            margin: 0;
+                            flex-shrink: 0;
+                            cursor: pointer;
+                        }
+                        .fd-pay-option span {
+                            font-size: 14px;
+                            font-weight: 600;
+                            color: #141414;
+                            line-height: 1.3;
+                        }
+                        .fd-pay-details {
+                            background: #fdfbf7;
+                            border: 1px solid #ece3d5;
+                            border-radius: 10px;
+                            padding: 20px;
+                        }
+                        .fd-save-check {
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+                            margin-top: 14px;
+                            font-size: 13px;
+                            color: #444;
+                        }
+                        .fd-save-check input[type="checkbox"] {
+                            width: 16px;
+                            height: 16px;
+                            accent-color: var(--theme, #ff5e14);
+                            margin: 0;
+                            flex-shrink: 0;
+                            cursor: pointer;
+                        }
+                        .fd-summary-sticky {
+                            position: sticky;
+                            top: 100px;
+                        }
+                        .fd-summary-top {
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            margin-bottom: 16px;
+                            padding-bottom: 14px;
+                            border-bottom: 1px solid #f0e8dc;
+                        }
+                        .fd-summary-top h2 {
+                            margin: 0;
+                            font-size: 22px;
+                            font-weight: 700;
+                        }
+                        .fd-add-more {
+                            font-size: 13px;
+                            font-weight: 600;
+                            color: var(--theme, #ff5e14);
+                            text-decoration: underline;
+                        }
+                        .fd-summary-rows {
+                            margin-top: 16px;
+                            padding-top: 14px;
+                            border-top: 1px dashed #dfd5c5;
+                            display: flex;
+                            flex-direction: column;
+                            gap: 10px;
+                        }
+                        .fd-summary-row {
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            font-size: 14px;
+                            color: #555;
+                        }
+                        .fd-summary-row.is-total {
+                            padding-top: 10px;
+                            border-top: 2px solid #141414;
+                            font-size: 18px;
+                            font-weight: 700;
+                            color: #141414;
+                        }
+                        .fd-pay-btn {
+                            width: 100%;
+                            display: inline-flex;
+                            align-items: center;
+                            justify-content: center;
+                            padding: 15px 24px;
+                            font-size: 16px;
+                            font-weight: 600;
+                            color: #ffffff !important;
+                            background: var(--theme, #ff5e14);
+                            border: none;
+                            border-radius: 10px;
+                            cursor: pointer;
+                            transition: background-color 0.2s ease;
+                            text-decoration: none;
+                        }
+                        .fd-pay-btn:hover {
+                            background: #141414;
+                            color: #ffffff !important;
+                        }
+                        .upi-app-btn {
+                            padding: 7px 14px;
+                            border: 1px solid #dfd5c5;
+                            border-radius: 8px;
+                            background: #ffffff;
+                            color: #141414;
+                            font-size: 13px;
+                            font-weight: 600;
+                            cursor: pointer;
+                            transition: all 0.2s;
+                        }
+                        .upi-app-btn:hover {
+                            border-color: var(--theme, #ff5e14);
+                            color: var(--theme, #ff5e14);
+                        }
+                    </style>
                     <div class="container">
-                        <div class="row">
-                            <div class="col-12">
-                                <form action="#" method="post">
-                                    <div class="row g-4">
-                                        <div class="col-md-5 col-lg-4 col-xl-3">
-                                            <div class="checkout-radio">
-                                                <p class="primary-text">Select any one</p>
-                                                <div class="checkout-radio-wrapper">
-                                                    <div class="checkout-radio-single">
-                                                        <input type="checkbox" class="form-check-input" id="cCard" name="pay-method" value="Credit/Debit Cards">
-                                                        <label for="cCard">Credit/Debit Cards</label>
-                                                    </div>
-                                                    <div class="checkout-radio-single">
-                                                        <input type="checkbox" class="form-check-input" id="paypal" name="pay-method" value="PayPal">
-                                                        <label for="paypal">PayPal</label>
-                                                    </div>
-                                                    <div class="checkout-radio-single">
-                                                        <input type="checkbox" class="form-check-input" id="payoneer" name="pay-method" value="Payoneer">
-                                                        <label for="payoneer">Payoneer</label>
-                                                    </div>
-                                                    <div class="checkout-radio-single">
-                                                        <input type="checkbox" class="form-check-input" id="visa" name="pay-method" value="Visa">
-                                                        <label for="visa">Visa</label>
-                                                    </div>
-                                                    <div class="checkout-radio-single">
-                                                        <input type="checkbox" class="form-check-input" id="mastercard" name="pay-method" value="Mastercard">
-                                                        <label for="mastercard">Mastercard</label>
-                                                    </div>
-                                                    <div class="checkout-radio-single">
-                                                        <input type="checkbox" class="form-check-input" id="fastPay" name="pay-method" value="Fastpay">
-                                                        <label for="fastPay">Fastpay</label>
-                                                    </div>
-                                                </div>
-                                            </div>
+                        <form action="#" method="post">
+                            <div class="row g-4 align-items-start">
+                                <!-- Left Column: Billing + Payment Method -->
+                                <div class="col-lg-7">
+                                    <div class="fd-checkout-card">
+                                        <div class="fd-step-header">
+                                            <span class="fd-step-num">1</span>
+                                            <h2>Delivery &amp; Billing Details</h2>
                                         </div>
-                                        <div class="col-md-7 col-lg-8 col-xl-9">
-                                            <div class="checkout-single-wrapper">
-                                                <div class="checkout-single boxshado-single">
-                                                    <h2>Billing address</h2>
-                                                    <div class="checkout-single-form">
-                                                        <div class="row g-4">
-                                                            <div class="col-lg-6">
-                                                                <div class="input-single">
-                                                                    <input type="text" name="user-first-name" id="userFirstName" required="" placeholder="First Name">
-                                                                </div>
-                                                            </div>
-                                                            <div class="col-lg-6">
-                                                                <div class="input-single">
-                                                                    <input type="text" name="user-last-name" id="userLastName" required="" placeholder="Last Name">
-                                                                </div>
-                                                            </div>
-                                                            <div class="col-lg-6">
-                                                                <div class="input-single">
-                                                                    <input type="email" name="user-check-email" id="userCheckEmail" required="" placeholder="Your Email">
-                                                                </div>
-                                                            </div>
-                                                            <div class="col-lg-6">
-                                                                <div class="input-single">
-                                                                    <div class="form">
-                                                                        <select class="single-select w-100">
-                                                                                <option>USA</option>
-                                                                                <option>Aus</option>
-                                                                                <option>UK</option>
-                                                                            </select>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                            <div class="col-lg-12">
-                                                                <div class="input-single">
-                                                                    <textarea name="user-address" id="userAddress" placeholder="Address"></textarea>
-                                                                </div>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <div class="checkout-single checkout-single-bg">
-                                                    <h3>Payment Methods</h3>
-                                                    <div class="checkout-single-form">
-                                                        <p class="payment"></p>
-                                                        <div class="row g-3">
-                                                            <div class="col-lg-12">
-                                                                <div class="input-single">
-                                                                    <label for="userCardNumber">Card number</label>
-                                                                    <input type="number" name="user-card-number" id="userCardNumber" placeholder="0000 0000 0000 0000">
-                                                                </div>
-                                                            </div>
-                                                            <div class="col-lg-6">
-                                                                <div class="input-single">
-                                                                    <label for="userCardDate">Expiry date</label>
-                                                                    <input type="text" id="userCardDate" placeholder="DD/MM/YY">
-                                                                </div>
-                                                            </div>
-                                                            <div class="col-lg-6">
-                                                                <div class="input-single">
-                                                                    <label for="userCvc">Cvc / Cvv</label>
-                                                                    <input type="text" maxlength="3" name="user-card-cvc" id="userCvc" required="" placeholder="3 Digits">
-                                                                </div>
-                                                            </div>
-                                                            <div class="col-lg-12">
-                                                                <div class="input-single">
-                                                                    <label for="userCardName">Name on card</label>
-                                                                    <input type="text" name="user-card-name" id="userCardName" placeholder="Name">
-                                                                </div>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div class="input-single input-check payment-save">
-                                                        <input type="checkbox" class="form-check-input" name="save-for-next" id="saveForNext">
-                                                        <label for="saveForNext">Save for my next payment</label>
-                                                    </div>
-                                                    <div class="mt-4">
-                                                        <a href="../shop/checkout.html" class="theme-btn">
-                                                                <span> Payment Now</span>
-                                                            </a>
-                                                    </div>
-                                                </div>
+                                        <div class="row g-3">
+                                            <div class="col-md-6 fd-field">
+                                                <label for="userFirstName">First Name *</label>
+                                                <input type="text" name="user-first-name" id="userFirstName" required placeholder="First Name">
+                                            </div>
+                                            <div class="col-md-6 fd-field">
+                                                <label for="userLastName">Last Name</label>
+                                                <input type="text" name="user-last-name" id="userLastName" placeholder="Last Name">
+                                            </div>
+                                            <div class="col-md-6 fd-field">
+                                                <label for="userCheckEmail">Email Address *</label>
+                                                <input type="email" name="user-check-email" id="userCheckEmail" required placeholder="you@example.com">
+                                            </div>
+                                            <div class="col-md-6 fd-field">
+                                                <label for="userPhone">Mobile Number (+91)</label>
+                                                <input type="tel" name="user-phone" id="userPhone" maxlength="10" placeholder="10-digit mobile number">
+                                            </div>
+                                            <div class="col-md-6 fd-field">
+                                                <label for="userCountry">Country</label>
+                                                <select class="w-100" id="userCountry">
+                                                    <option value="India" selected>India</option>
+                                                    <option value="USA">USA</option>
+                                                    <option value="UK">UK</option>
+                                                    <option value="UAE">UAE</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-md-6 fd-field">
+                                                <label for="userPincode">PIN Code</label>
+                                                <input type="text" name="user-pincode" id="userPincode" maxlength="6" placeholder="e.g. 400001">
+                                            </div>
+                                            <div class="col-12 fd-field">
+                                                <label for="userAddress">Delivery Address</label>
+                                                <textarea name="user-address" id="userAddress" placeholder="Flat / House No., Street, Landmark, City, State"></textarea>
                                             </div>
                                         </div>
                                     </div>
-                                </form>
+
+                                    <div class="fd-checkout-card mb-0">
+                                        <div class="fd-step-header">
+                                            <span class="fd-step-num">2</span>
+                                            <h3>Select Payment Method</h3>
+                                        </div>
+
+                                        <div class="fd-pay-options">
+                                            <label class="fd-pay-option" for="payCod">
+                                                <input type="radio" id="payCod" name="pay-method" value="Cash on Delivery">
+                                                <span>Cash on Delivery</span>
+                                            </label>
+                                            <label class="fd-pay-option" for="payUpi">
+                                                <input type="radio" id="payUpi" name="pay-method" value="UPI">
+                                                <span>UPI</span>
+                                            </label>
+                                            <label class="fd-pay-option" for="payCard">
+                                                <input type="radio" id="payCard" name="pay-method" value="Card (Credit or Debit)">
+                                                <span>Card (Credit / Debit)</span>
+                                            </label>
+                                        </div>
+
+                                        <div id="checkout-payment-box" class="fd-pay-details" style="display: none;">
+                                            <p class="payment" style="display:none;"></p>
+
+                                            <div id="pay-panel-cod" style="display: none;">
+                                                <p style="margin: 0; color: #333; font-size: 14px;">
+                                                    <i class="fa-solid fa-money-bill-wave" style="color: var(--theme, #ff5e14); margin-right: 8px;"></i>
+                                                    Pay via <strong>Cash</strong> or <strong>UPI QR</strong> at your doorstep when your order arrives.
+                                                </p>
+                                            </div>
+
+                                            <div id="pay-panel-upi" class="row g-3" style="display: none;">
+                                                <div class="col-12">
+                                                    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                                                        <button type="button" class="upi-app-btn" data-suffix="@okaxis">Google Pay</button>
+                                                        <button type="button" class="upi-app-btn" data-suffix="@ybl">PhonePe</button>
+                                                        <button type="button" class="upi-app-btn" data-suffix="@paytm">Paytm</button>
+                                                        <button type="button" class="upi-app-btn" data-suffix="@upi">BHIM UPI</button>
+                                                    </div>
+                                                    <div class="fd-field">
+                                                        <label for="userUpiId">UPI ID (GPay / PhonePe / Paytm / BHIM)</label>
+                                                        <input type="text" name="user-upi-id" id="userUpiId" placeholder="mobile@okaxis or name@ybl">
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div id="pay-panel-card" class="row g-3" style="display: none;">
+                                                <div class="col-12 fd-field">
+                                                    <label for="userCardNumber">Card Number (RuPay / Visa / Mastercard)</label>
+                                                    <input type="text" maxlength="19" name="user-card-number" id="userCardNumber" placeholder="0000 0000 0000 0000">
+                                                </div>
+                                                <div class="col-md-6 fd-field">
+                                                    <label for="userCardDate">Expiry Date (MM/YY)</label>
+                                                    <input type="text" maxlength="5" id="userCardDate" placeholder="MM/YY">
+                                                </div>
+                                                <div class="col-md-6 fd-field">
+                                                    <label for="userCvc">CVV</label>
+                                                    <input type="password" maxlength="3" name="user-card-cvc" id="userCvc" placeholder="3 Digits">
+                                                </div>
+                                                <div class="col-12 fd-field">
+                                                    <label for="userCardName">Name on Card</label>
+                                                    <input type="text" name="user-card-name" id="userCardName" placeholder="Cardholder Name">
+                                                </div>
+                                            </div>
+
+                                            <div id="pay-save-wrap" class="fd-save-check" style="display: none;">
+                                                <input type="checkbox" name="save-for-next" id="saveForNext">
+                                                <label for="saveForNext" style="margin:0;cursor:pointer;">Save card as per RBI tokenization guidelines</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Right Column: Sticky Editable Order Summary + Pay Button -->
+                                <div class="col-lg-5">
+                                    <div class="fd-checkout-card fd-summary-sticky mb-0">
+                                        <div class="fd-summary-top">
+                                            <h2>Your Order</h2>
+                                            <a href="../shop/shop.html" class="fd-add-more">+ Add more items</a>
+                                        </div>
+
+                                        <div id="checkout-cart-items"></div>
+
+                                        <div id="checkout-cart-summary" class="fd-summary-rows">
+                                            <div class="fd-summary-row">
+                                                <span>Items</span>
+                                                <span id="checkout-total-count">0 items</span>
+                                            </div>
+                                            <div class="fd-summary-row">
+                                                <span>Delivery</span>
+                                                <span style="color:#2e8b57;font-weight:600;">FREE</span>
+                                            </div>
+                                            <div class="fd-summary-row is-total">
+                                                <span>Total Payable</span>
+                                                <span id="checkout-total-amount" style="color:var(--theme,#ff5e14);">$0.00</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="mt-4">
+                                            <a href="javascript:void(0)" id="checkout-pay-btn" class="fd-pay-btn">
+                                                Payment Now
+                                            </a>
+                                        </div>
+                                        <div id="checkout-payment-alert" class="checkout-payment-alert"></div>
+                                    </div>
+                                </div>
                             </div>
-                        </div>
+                        </form>
                     </div>
                 </section>
 

@@ -23,7 +23,7 @@
                 </div>
                 <ul>
                     <li>
-                        <i class="fa-solid fa-location-dot"></i> No 38 A, East Madison Street, Baltimore,
+                        <i class="fa-solid fa-location-dot"></i> No 38 A, MG Road, Indiranagar, Bengaluru, Karnataka 560038
                     </li>
                     <li>
                         <i class="fa-solid fa-envelope"></i>
@@ -50,38 +50,14 @@
                                     <li>
                                         <a href="${base}about.html">About Us</a>
                                     </li>
-                                    <li class="has-dropdown">
-                                        <a href="javascript:void(0)">Menus</a>
-                                        <ul class="submenu">
-                                            <li><a href="${base}menus/menu-2.html">Food Menu</a></li>
-                                            <li><a href="${base}menus/food.html">New Food</a></li>
-                                        </ul>
+                                    <li>
+                                        <a href="${base}menus/menu-2.html">Menu</a>
                                     </li>
-                                    <li class="has-dropdown">
-                                        <a href="javascript:void(0)">Shop</a>
-                                        <ul class="submenu">
-                                            <li><a href="${base}shop/shop.html">Shop</a></li>
-                                            <li><a href="${base}shop/shop-details.html">Shop Details</a></li>
-                                            <li><a href="${base}shop/shop-cart.html">Shop Cart</a></li>
-                                            <li><a href="${base}shop/checkout.html">Checkout</a></li>
-                                        </ul>
+                                    <li>
+                                        <a href="${base}shop/shop.html">Shop</a>
                                     </li>
-                                    <li class="has-dropdown">
-                                        <a href="javascript:void(0)">Pages</a>
-                                        <ul class="submenu">
-                                            <li><a href="${base}pages/team.html">Our Chef</a></li>
-                                            <li><a href="${base}pages/team-details.html">Chef Details</a></li>
-                                            <li><a href="${base}pages/award.html">Award</a></li>
-                                            <li><a href="${base}reservation.html">Reservation</a></li>
-                                            <li><a href="${base}pages/404.html">Error 404</a></li>
-                                        </ul>
-                                    </li>
-                                    <li class="has-dropdown">
-                                        <a href="javascript:void(0)">Blog</a>
-                                        <ul class="submenu">
-                                            <li><a href="${base}blog/news.html">Blog</a></li>
-                                            <li><a href="${base}blog/news-details.html">Blog Details</a></li>
-                                        </ul>
+                                    <li>
+                                        <a href="${base}blog/news.html">Blog</a>
                                     </li>
                                     <li>
                                         <a href="${base}reservation.html">Reservation</a>
@@ -155,7 +131,7 @@
         </div>
         <div class="copyright-text wow fadeInUp" data-wow-delay=".7s">
             <p>
-                Food KITdokan 2026 | All Rights Reserved.
+                Foodify 2026 | All Rights Reserved.
             </p>
             <ul>
                 <li>
@@ -199,6 +175,11 @@
         var footerTarget = document.getElementById("site-footer");
         if (footerTarget) {
             footerTarget.outerHTML = footerHtml;
+        }
+        if (!document.querySelector('script[src*="assets/js/cart.js"]')) {
+            var cartScript = document.createElement("script");
+            cartScript.src = base + "assets/js/cart.js";
+            document.body.appendChild(cartScript);
         }
     }
 })();
