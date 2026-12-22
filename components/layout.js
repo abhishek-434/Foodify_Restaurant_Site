@@ -17,8 +17,8 @@
                 <div class="social-icon">
                     <span>We Are Social :</span>
                     <a href="#"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                    <a href="#"><i class="fab fa-vimeo-v"></i></a>
+                    <a href="#"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:14px;height:14px;fill:currentColor;vertical-align:-0.125em;"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
                     <a href="#"><i class="fab fa-pinterest-p"></i></a>
                 </div>
                 <ul>
@@ -112,7 +112,7 @@
         </div>
         <div class="footer-bottom-sec wow fadeInUp" data-wow-delay=".5s">
             <a href="${base}index.html" class="footer-logo">
-                <img src="${base}assets/img/footer-logo.png" alt="img">
+                <img src="${base}assets/img/logo/logo.png" alt="Ember &amp; Olive">
             </a>
             <ul>
                 <li><a href="${base}index.html">Home</a></li>
@@ -124,8 +124,8 @@
             </ul>
             <div class="social-icon">
                 <a href="#"><i class="fab fa-facebook-f"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-                <a href="#"><i class="fab fa-vimeo-v"></i></a>
+                <a href="#"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:14px;height:14px;fill:currentColor;vertical-align:-0.125em;"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
                 <a href="#"><i class="fab fa-pinterest-p"></i></a>
             </div>
         </div>

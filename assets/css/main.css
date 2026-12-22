@@ -1254,7 +1254,8 @@ span {
 }
 
 .header-main .logo img,
-.offcanvas__logo img {
+.offcanvas__logo img,
+.footer-section .footer-bottom-sec .footer-logo img {
     max-height: 68px;
     width: auto;
     height: auto;
@@ -4973,6 +4974,7 @@ span {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 16px;
     border: 1px solid rgb(255, 255, 255);
     background-color: #0A1514;
     padding: 20px 32px;
@@ -4993,8 +4995,9 @@ span {
 }
 
 .new-food-box-items .food-content .title-24 {
-    font-size: 32px;
+    font-size: 26px;
     font-weight: 400;
+    white-space: nowrap;
 }
 
 @media (max-width: 1399px) {
@@ -5016,6 +5019,8 @@ span {
     font-weight: 400;
     color: var(--white);
     font-family: "ZCOOL XiaoWei", sans-serif;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 @media (max-width: 1399px) {
@@ -9371,15 +9376,20 @@ span {
 }
 
 .contact-form-box .form-clt input,
+.contact-form-box .form-clt select,
 .contact-form-box .form-clt textarea {
-    line-height: 1;
+    line-height: 1.2;
     padding: 17px 20px;
     width: 100%;
-    text-transform: capitalize;
     color: var(--text);
     border-radius: 8px;
     border: 1px solid rgb(10, 21, 20);
     background: transparent;
+    outline: none;
+}
+
+.contact-form-box .form-clt select {
+    cursor: pointer;
 }
 
 .contact-form-box .form-clt input::placeholder,
