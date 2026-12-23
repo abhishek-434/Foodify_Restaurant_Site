@@ -4667,6 +4667,9 @@ span {
 .award-wrapper .award-main-items .award-hover-items .items-award-box .thumb {
     border-radius: 20px;
     max-width: 375px;
+    width: 100%;
+    height: 340px;
+    overflow: hidden;
 }
 
 @media (max-width: 1199px) {

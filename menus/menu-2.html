@@ -67,7 +67,7 @@
                             </div>
                         </div>
                         <p class="text d-none d-xl-block">
-                            Developing personalized charity journeys to increase donor satisfaction strengthen community trust and expand our humanitarian by global philanthropic.
+                            Ember &amp; Olive brings together regional Indian recipes, wood-fired tandoor craft, and warm hospitality in the heart of Indiranagar, Bengaluru.
                         </p>
                         <div class="mobile-menu fix"></div>
                         <div class="off-contact-info">
@@ -449,13 +449,13 @@
                                             <div class="col-lg-12 wow fadeInUp" data-wow-delay=".2s">
                                                 <div class="form-clt">
                                                     <span>FULL NAME</span>
-                                                    <input type="text" name="name" placeholder="Jeson Holder">
+                                                    <input type="text" name="name" placeholder="Aarav Sharma" required>
                                                 </div>
                                             </div>
                                             <div class="col-lg-12 wow fadeInUp" data-wow-delay=".4s">
                                                 <div class="form-clt">
                                                     <span>EMAIL ADDRESS</span>
-                                                    <input type="text" name="email" placeholder="info,example@gmail.com">
+                                                    <input type="email" name="email" placeholder="hello@emberandolive.in" required>
                                                 </div>
                                             </div>
                                             <div class="col-lg-12 wow fadeInUp" data-wow-delay=".6s">
@@ -528,6 +528,25 @@
     <script src="../assets/js/wow.min.js"></script>
     <!--<< Main.js >>-->
     <script src="../assets/js/main.js"></script>
+    <script>
+        (function () {
+            var form = document.getElementById('contact-form');
+            if (!form) return;
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                var existing = form.querySelector('.contact-success-msg');
+                if (existing) existing.remove();
+                var nameInput = form.querySelector('input[name="name"]');
+                var name = nameInput && nameInput.value.trim() ? nameInput.value.trim() : 'Guest';
+                var msg = document.createElement('p');
+                msg.className = 'contact-success-msg';
+                msg.style.cssText = 'margin-top: 16px; padding: 12px 16px; border-radius: 8px; border: 1px solid rgb(10, 21, 20); background: rgba(10, 21, 20, 0.06); color: rgb(10, 21, 20);';
+                msg.textContent = 'Thank you, ' + name + '! Your message has been received. Our team will get back to you shortly.';
+                form.appendChild(msg);
+                form.reset();
+            });
+        })();
+    </script>
 </body>
 
 </html>
