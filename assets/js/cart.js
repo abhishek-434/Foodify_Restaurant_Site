@@ -635,7 +635,7 @@
                 '      <span class="head text-nowrap">' + item.name + '</span>',
                 '    </div>',
                 '  </td>',
-                '  <td class="text-center"><span class="price-usd">' + formatMoney(item.price) + ' USD</span></td>',
+                '  <td class="text-center"><span class="price-usd">' + formatMoney(item.price) + '</span></td>',
                 '  <td class="price-quantity text-center">',
                 '    <div class="quantity d-inline-flex align-items-center justify-content-center gap-1 py-2 px-4 border n50-border_20 text-sm">',
                 '      <button type="button" class="sc-dec"><i class="fal fa-minus"></i></button>',
@@ -643,7 +643,7 @@
                 '      <button type="button" class="sc-inc"><i class="fal fa-plus"></i></button>',
                 '    </div>',
                 '  </td>',
-                '  <td class="text-center"><span class="price-usd">' + formatMoney(item.price * item.qty) + ' USD</span></td>',
+                '  <td class="text-center"><span class="price-usd">' + formatMoney(item.price * item.qty) + '</span></td>',
                 '</tr>'
             ].join("");
         }).join("");
@@ -651,8 +651,8 @@
         var totals = getTotals(cart);
         var subEl = document.querySelector(".cart-total-items .subtotal");
         var totEl = document.querySelector(".cart-total-items .price");
-        if (subEl) subEl.textContent = formatMoney(totals.subtotal) + " USD";
-        if (totEl) totEl.textContent = formatMoney(totals.subtotal) + " USD";
+        if (subEl) subEl.textContent = formatMoney(totals.subtotal);
+        if (totEl) totEl.textContent = formatMoney(totals.subtotal);
 
         if (!tbody.dataset.bound) {
             tbody.dataset.bound = "1";
